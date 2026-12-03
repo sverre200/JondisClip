@@ -4,7 +4,7 @@ Always-on game clipping for Windows. It quietly keeps the last few minutes of yo
 
 ## Download
 
-**[Download the latest version](https://github.com/sverre200/JondisClip/releases/latest)** (the `JondisClip-Setup-….exe` file, marked "the installer").
+**[Download JondisClip for Windows](https://github.com/sverre200/JondisClip/releases/download/v0.1.56/JondisClip-Setup-0.1.56.exe)** (version 0.1.56, the installer).
 
 1. Run the file you downloaded. Windows may say "Windows protected your PC", because the app isn't signed. Click **More info**, then **Run anyway**. You only need to do this once.
 2. Click **Install**. It installs for you only and needs no administrator rights.
@@ -12,7 +12,7 @@ Always-on game clipping for Windows. It quietly keeps the last few minutes of yo
 
 Requires Windows 10 or 11, 64-bit. A fuller guide, `README.txt`, is installed with the app, in `%LOCALAPPDATA%\Programs\JondisClip` (paste that into File Explorer's address bar).
 
-Would you rather not install anything? The release page also has `JondisClip-….zip`: unzip the folder somewhere it can stay and double-click `JondisClip.exe`.
+Would you rather not install anything? The [release page](https://github.com/sverre200/JondisClip/releases/latest) has it as a zip, marked "without an installer": unzip the folder somewhere it can stay and double-click `JondisClip.exe`.
 
 ## Already have JondisClip from a zip?
 
