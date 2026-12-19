@@ -4,7 +4,7 @@ Always-on game clipping for Windows. It quietly keeps the last few minutes of yo
 
 ## Download
 
-**[Download Munin for Windows](https://github.com/sverre200/JondisClip/releases/download/v0.1.89/Munin-Setup-0.1.89.exe)** (version 0.1.89, the installer).
+**[Download Munin for Windows](https://github.com/sverre200/JondisClip/releases/download/v0.1.90/Munin-Setup-0.1.90.exe)** (version 0.1.90, the installer).
 
 1. Run the file you downloaded. Windows may say "Windows protected your PC", because the app isn't signed. Click **More info**, then **Run anyway**. You only need to do this once.
 2. Click **Install**. It installs for you only and needs no administrator rights.
