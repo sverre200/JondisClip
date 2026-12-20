@@ -7,7 +7,7 @@ Always-on game clipping for Windows. It quietly keeps the last few minutes of yo
 **[Download Munin for Windows](https://github.com/sverre200/JondisClip/releases/latest/download/Munin-Setup.exe)** (the installer).
 
 1. Run the file you downloaded. Windows may say "Windows protected your PC", because the app isn't signed. Click **More info**, then **Run anyway**. You only need to do this once.
-2. Click **Install**. It installs for you only and needs no administrator rights.
+2. Choose where your clips should be saved, or keep the standard folder, and continue to **Install**. It installs for you only and needs no administrator rights.
 3. Start **Munin** from the Start menu. It is now in the system tray, by the clock. Press **F8** to save the last 5 minutes.
 
 Requires Windows 10 or 11, 64-bit. A fuller guide, `README.txt`, is installed with the app, in `%LOCALAPPDATA%\Programs\Munin` (paste that into File Explorer's address bar).
