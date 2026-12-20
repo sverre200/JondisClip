@@ -1,6 +1,6 @@
 # Munin
 
-Always-on game clipping for Windows. It quietly keeps the last few minutes of your screen and sound, and saves them when you press a hotkey (Alt+F10). It's built to stay out of your game's way.
+Always-on game clipping for Windows. It quietly keeps the last few minutes of your screen and sound, and saves them when you press a hotkey (F8). It's built to stay out of your game's way.
 
 ## Download
 
@@ -8,7 +8,7 @@ Always-on game clipping for Windows. It quietly keeps the last few minutes of yo
 
 1. Run the file you downloaded. Windows may say "Windows protected your PC", because the app isn't signed. Click **More info**, then **Run anyway**. You only need to do this once.
 2. Click **Install**. It installs for you only and needs no administrator rights.
-3. Start **Munin** from the Start menu. It is now in the system tray, by the clock. Press **Alt+F10** to save the last 5 minutes.
+3. Start **Munin** from the Start menu. It is now in the system tray, by the clock. Press **F8** to save the last 5 minutes.
 
 Requires Windows 10 or 11, 64-bit. A fuller guide, `README.txt`, is installed with the app, in `%LOCALAPPDATA%\Programs\Munin` (paste that into File Explorer's address bar).
 
